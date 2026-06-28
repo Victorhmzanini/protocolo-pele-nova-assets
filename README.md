@@ -1,0 +1,1 @@
+# protocolo-pele-nova-assets
